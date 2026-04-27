@@ -1,0 +1,46 @@
+{
+  "name": "discourse-connect-provider",
+  "version": "0.1.0",
+  "description": "Tiny TypeScript helpers for acting as the Discourse Connect (SSO) identity provider for your Discourse community.",
+  "type": "module",
+  "license": "MIT",
+  "author": "David Glass <glassd@glassd.ca>",
+  "homepage": "https://github.com/glassd/discourse-connect-provider#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/glassd/discourse-connect-provider.git"
+  },
+  "bugs": {
+    "url": "https://github.com/glassd/discourse-connect-provider/issues"
+  },
+  "keywords": [
+    "discourse",
+    "discourse-connect",
+    "discourse-sso",
+    "sso",
+    "single-sign-on",
+    "identity-provider",
+    "hmac",
+    "typescript"
+  ],
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
